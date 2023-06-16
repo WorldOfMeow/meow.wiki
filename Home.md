@@ -8,4 +8,4 @@ Browse the Wiki by Selecting a Page
 * Distribution of misinformation is NOT welcome.
 
 
-**Start by creating a Issue or Message us privately**
+_Start by creating a Issue or Message us privately_
