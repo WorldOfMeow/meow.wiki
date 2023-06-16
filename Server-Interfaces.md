@@ -1,4 +1,4 @@
-## Create Server
+## Server Example
 ```java
 Meow.DataSerializer<String> stringSerializer = Templates.stringSerializer;        
 Meow.Server<Meow.ServerClient<String>, String> server = new Meow.Server<>(stringSerializer, Meow.ServerClient::new);
