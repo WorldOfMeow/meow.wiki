@@ -46,6 +46,7 @@ MeowServerInterface<String> meowServerInterface = new MeowServerInterface<>() {
         System.out.println("Server is starting...");
     }
 };
+```
 ### Add the Interface
 ```java
 server.addInterface(meowServerInterface);
