@@ -1,7 +1,10 @@
-## Example
+## Create Server
 ```java
 Meow.DataSerializer<String> stringSerializer = Templates.stringSerializer;        
 Meow.Server<Meow.ServerClient<String>, String> server = new Meow.Server<>(stringSerializer, Meow.ServerClient::new);
+```
+## Create MeowServerInterface
+```java
 MeowServerInterface<String> meowServerInterface = new MeowServerInterface<>() {
     Meow.Server<Meow.ServerClient<String>, String> server; // Create a Instance for the Server if needed
     @Override
@@ -39,12 +42,14 @@ MeowServerInterface<String> meowServerInterface = new MeowServerInterface<>() {
         System.out.println("Server is starting...");
     }
 };
-
+### Add the Interface
+```java
 server.addInterface(meowServerInterface);
-
+```
+### Test the Interface
+```java
 server.onReceived((client, data) -> {
 System.out.println("Received data: " + data);
 });
-
 server.start(null, 800);
 ```
