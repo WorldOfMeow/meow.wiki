@@ -31,6 +31,7 @@ server.start(null, 800); // Start the server to no bound address and port 800
 ## Creating a Client
 ```java
 Meow.Client<String> client = new Meow.Client<>(stringSerializer);
+```
 ### Example Client Ussage
 ```java
 client.setAutoReconnect(true); // enable the auto-reconnect
