@@ -20,7 +20,7 @@ MeowServerInterface<String> meowServerInterface = new MeowServerInterface<>() {
     public void onStop() {
         System.out.println("Server stopped!");
     }
-    Override
+    @Override
     public void onReceived(Meow.ServerClient<String> client, String data, AtomicBoolean forward) {
         forward.set(false); // Interrupted the forwarding of the data to other listeners.
         client.send(data);
