@@ -70,7 +70,7 @@ Meow.Client<String> client = new Meow.Client<>(stringSerializer);
         allow.set(true);
     });
 ```
-# Create and add a MeowClientInterface
+## Create and add a MeowClientInterface
 ```java
         client.addInterface(new MeowClientInterface<>() {
             @Override
