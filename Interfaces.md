@@ -60,7 +60,11 @@ server.start(null, 800);
 ```
 
 
+
 # MeowClientInterface
+* Is essentially the same as the Server Interface
+Note: The MeowClientInterface has not been tested.
+
 Create Example Client
 ```java
 Meow.Client<String> client = new Meow.Client<>(stringSerializer);
