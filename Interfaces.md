@@ -2,7 +2,7 @@
 * The MeowServerInterface is a interface class with more or less the same features as the event consumers.
 * The Interfaces are always first in the line of execution and have no built-in error handling.
 * The interfaces execute in sorted order first to last.
-### Create Example Server
+Create Example Server
 ```java
 Meow.DataSerializer<String> stringSerializer = Templates.stringSerializer;        
 Meow.Server<Meow.ServerClient<String>, String> server = new Meow.Server<>(stringSerializer, Meow.ServerClient::new);
