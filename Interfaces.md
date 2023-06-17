@@ -29,19 +29,19 @@ MeowServerInterface<String> meowServerInterface = new MeowServerInterface<>() {
     public void onDisconnected(Meow.ServerClient<String> client) {
         System.out.println("Client disconnected!");
     }
-    Override
+    @Override
     public void onException(Meow.ServerClient<String> client, Throwable e) {
         System.out.println("Exception occurred!");
     }
-    Override
+    @Override
     public void onConfigured(ServerBootstrap bootstrap) {
         System.out.println("Server configured!");
     }
-    Override
+    @Override
     public void onChannelInitialized(SocketChannel channel) {
         System.out.println("Client connecting...");
     }
-    Override
+    @Override
     public void beforeStart(Meow.Server<Meow.ServerClient<String>, String> server) {
         this.server = server;
         System.out.println("Server is starting...");
